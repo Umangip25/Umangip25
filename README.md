@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:a855f7,100:ec4899&height=220&section=header&text=Umangi%20Prajapati&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Frontend%20Software%20Engineer%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20TypeScript%20%C2%B7%20AI&descSize=18&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:a855f7,100:ec4899&height=220&section=header&text=Umangi%20Prajapati&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Frontend%20Software%20Engineer%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20TypeScript%20%C2%B7%20JavaScript%20%C2%B7%20AI&descSize=18&descAlignY=60&animation=fadeIn" width="100%"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=700&height=60&lines=Turning+Figma+designs+into+pixel-perfect+UIs+%F0%9F%8E%A8;Performance+engineer+%E2%80%94+15-30%25+faster+in+production+%E2%9A%A1;Building+AI-powered+apps+with+GPT-4o+%F0%9F%A4%96;4%2B+years+%7C+Optum+%C2%B7+Bank+of+America+%C2%B7+Production-grade+UIs)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=700&height=60&lines=Turning+Figma+designs+into+pixel-perfect+UIs+%F0%9F%8E%A8;Performance+engineer+%E2%80%94+15-30%25+faster+in+production+%E2%9A%A1;Building+AI-powered+apps+with+GPT-4o+%F0%9F%A4%96;4%2B+years+%7C+Optum+%C2%B7+Bank+of+America+%C2%B7+Production+UIs)](https://git.io/typing-svg)
 
 </div>
 
@@ -59,40 +59,50 @@ I'm a frontend-focused software engineer living at the intersection of **design 
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+<div align="justify">
 
-**Core**
-
-[![Skills](https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind&theme=dark)](https://skillicons.dev)
-
-**State, APIs & Data**
-
-[![Skills](https://skillicons.dev/icons?i=redux,graphql&theme=dark)](https://skillicons.dev)
-&nbsp;
-![Zustand](https://img.shields.io/badge/Zustand-FF6600?style=flat-square&logo=npm&logoColor=white)
-![Context API](https://img.shields.io/badge/Context%20API-61DAFB?style=flat-square&logo=react&logoColor=black)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI%20GPT--4o-412991?style=flat-square&logo=openai&logoColor=white)
-
-**Styling**
-
-![Styled Components](https://img.shields.io/badge/Styled%20Components-DB7093?style=flat-square&logo=styled-components&logoColor=white)
-![Responsive Design](https://img.shields.io/badge/Responsive%20Design-38BDF8?style=flat-square)
-![WCAG](https://img.shields.io/badge/WCAG%20Accessible-008000?style=flat-square)
-&nbsp;
-[![Skills](https://skillicons.dev/icons?i=figma&theme=dark)](https://skillicons.dev)
-
-**Testing, Tools & Deploy**
-
-[![Skills](https://skillicons.dev/icons?i=jest,git,webpack,babel,vercel,jenkins&theme=dark)](https://skillicons.dev)
-&nbsp;
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![AEM Cloud](https://img.shields.io/badge/Adobe%20AEM-FF0000?style=flat-square&logo=adobe&logoColor=white)
-![Dexie.js](https://img.shields.io/badge/Dexie.js%20IndexedDB-FF6B35?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript%20ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Context API](https://img.shields.io/badge/Context%20API-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Zustand](https://img.shields.io/badge/Zustand-FF6600?style=for-the-badge&logo=npm&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![AEM Cloud](https://img.shields.io/badge/Adobe%20AEM%20Cloud-FF0000?style=for-the-badge&logo=adobe&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Styled Components](https://img.shields.io/badge/Styled%20Components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-38BDF8?style=for-the-badge)
+![SSR](https://img.shields.io/badge/SSR-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Lazy Loading](https://img.shields.io/badge/Lazy%20Loading-F59E0B?style=for-the-badge)
+![Code Splitting](https://img.shields.io/badge/Code%20Splitting-8B5CF6?style=for-the-badge)
+![WCAG](https://img.shields.io/badge/WCAG%20Accessible-008000?style=for-the-badge)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Enzyme](https://img.shields.io/badge/Enzyme-6DB33F?style=for-the-badge)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
+![Babel](https://img.shields.io/badge/Babel-F9DC3E?style=for-the-badge&logo=babel&logoColor=black)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-0A0A0A?style=for-the-badge&logo=githubactions&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile%2FScrum-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![XSS Prevention](https://img.shields.io/badge/XSS%20Prevention-DC2626?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI%20GPT--4o-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Dexie.js](https://img.shields.io/badge/Dexie.js%20IndexedDB-FF6B35?style=for-the-badge)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
 ---
+
 
 ## 🚀 Featured Project
 
@@ -159,13 +169,22 @@ I'm a frontend-focused software engineer living at the intersection of **design 
 
 ---
 
-## 🏆 Trophies
+## 🎓 Certifications
 
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Umangip25&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
+| Certificate | Issuer | Issued |
+| --- | --- | --- |
+| Hands-On AI: Build an AI Chatbot with GPT-4o and Next.js | LinkedIn Learning | Apr 2026 |
+| Integrating Generative AI into JavaScript Web Projects | LinkedIn Learning | Apr 2026 |
+| What is GenAI | LinkedIn Learning | Apr 2026 |
+| Cascading Style Sheets (CSS) | HackerRank | Apr 2026 |
+| JavaScript (Intermediate) | HackerRank | Apr 2026 |
+| Software Engineer | HackerRank | Apr 2026 |
+| REST API | HackerRank | Apr 2026 |
+| React JS | HackerRank Campus Club, AUFS | Mar 2026 |
+| JavaScript Specialist | HackerRank | Mar 2026 |
+| Frontend Developer (React) | HackerRank | Mar 2026 |
+| Programming in HTML5 with JavaScript and CSS3 | Coursera | Sep 2021 |
+| Using Python to Access Web Data | Coursera | Aug 2020 |
 
 ---
 
